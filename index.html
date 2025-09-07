@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⚠️ SYSTEM BREACH DETECTED</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="scanline"></div>
+    <div class="noise"></div>
+    
+    <div class="container">
+        <div class="terminal">
+            <div class="terminal-header">
+                <div class="terminal-buttons">
+                    <span class="terminal-button red"></span>
+                    <span class="terminal-button yellow"></span>
+                    <span class="terminal-button green"></span>
+                </div>
+                <div class="terminal-title">TERMINAL - SYSTEM PENETRATION IN PROGRESS</div>
+            </div>
+            <div class="terminal-content" id="terminal">
+                <div class="line">> INITIALIZING NEURAL NETWORK INTRUSION TOOLKIT v3.7.2</div>
+                <div class="line">> ESTABLISHING SECURE CONNECTION TO COMMAND & CONTROL SERVER...</div>
+                <div class="line" id="connection-line"></div>
+                <div class="line">> SCANNING LOCAL NETWORK FOR VULNERABILITIES...</div>
+                <div class="line" id="scan-line"></div>
+                <div class="line">> EXTRACTING SYSTEM INFORMATION...</div>
+                <div class="line" id="system-info"></div>
+                <div class="line">> ANALYZING BROWSER DATA...</div>
+                <div class="line" id="browser-data"></div>
+                <div class="line">> BYPASSING SECURITY PROTOCOLS...</div>
+                <div class="line" id="bypass-line"></div>
+                <div class="line">> ACCESSING WEBCAM FEED...</div>
+                <div class="line" id="webcam-line"></div>
+                <div class="line">> DOWNLOADING SENSITIVE DATA...</div>
+                <div class="progress-bar">
+                    <div class="progress" id="progress-bar"></div>
+                </div>
+                <div class="line" id="complete-line"></div>
+                <div class="blinking-cursor">_</div>
+            </div>
+        </div>
+        
+        <div class="warning-box" id="warning-box">
+            <div class="warning-header">
+                <i class="fas fa-shield-alt"></i>
+                <span>SECURITY ALERT</span>
+            </div>
+            <div class="warning-content">
+                <p>UNAUTHORIZED ACCESS DETECTED</p>
+                <p>System integrity compromised</p>
+                <button id="panic-button" class="panic-button">ACTIVATE COUNTERMEASURES</button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Audio elements -->
+    <audio id="typing-sound" src="https://www.soundjay.com/mechanical/sounds/typewriter-key-1.mp3" preload="auto"></audio>
+    <audio id="alert-sound" src="https://www.soundjay.com/mechanical/sounds/computer-beep-2.mp3" preload="auto"></audio>
+    
+    <script src="hacker-simulator.js"></script>
+</body>
+</html>
